@@ -13,3 +13,5 @@ http://users.monash.edu.au/~heikod/cubefree.html
 * Hans Ulrich Besche, Bettina Eick and Eamonn O'Brien: A MILLENNIUM PROJECT: CONSTRUCTING SMALL GROUPS. Int. J. Algebra Comput. 12, 623 (2002), http://dx.doi.org/10.1142/S0218196702001115
 
 * John H. Conway, Heiko Dietrich and Eamonn A. O’Brien: Counting groups: gnus, moas and other exotica", https://www.math.auckland.ac.nz/~obrien/research/gnu.pdf
+
+* Heiko Dietrich: On the groups of cube-free order. Diploma thesis, University of Braunschweig, 2005, http://users.monash.edu/~heikod/hddats/CubeFreeTh.pdf
