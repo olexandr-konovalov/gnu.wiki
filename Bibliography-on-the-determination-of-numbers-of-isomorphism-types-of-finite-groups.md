@@ -1,0 +1,15 @@
+# Packages for the computational algebra system GAP
+
+* Hans Ulrich Besche, Bettina Eick and Eamonn O'Brien: The Small Groups Library, http://www.icm.tu-bs.de/ag_algebra/software/small/
+
+* Bettina Eick and Michael Vaughan-Lee: SglPPow - Database of groups of prime-power order for some prime-powers,
+Version 1.1 (2014), http://www.icm.tu-bs.de/~beick/soft/sglppow/
+
+* Heiko Dietrich: Cubefree - Constructing  the Groups of a Given Cubefree Order, Version 1.15 (2015),
+http://users.monash.edu.au/~heikod/cubefree.html
+
+# Publications
+
+* Hans Ulrich Besche, Bettina Eick and Eamonn O'Brien: A MILLENNIUM PROJECT: CONSTRUCTING SMALL GROUPS. Int. J. Algebra Comput. 12, 623 (2002), http://dx.doi.org/10.1142/S0218196702001115
+
+* John H. Conway, Heiko Dietrich and Eamonn A. O’Brien: Counting groups: gnus, moas and other exotica", https://www.math.auckland.ac.nz/~obrien/research/gnu.pdf
