@@ -1,5 +1,8 @@
 # Packages for the computational algebra system GAP
 
+* Hans Ulrich Besche and Bettina Eick: GrpConst - Constructing the 
+Groups of a Given Order, Version 2.5 (2015), http://www.icm.tu-bs.de/~beick/so.html
+
 * Hans Ulrich Besche, Bettina Eick and Eamonn O'Brien: The Small Groups Library, http://www.icm.tu-bs.de/ag_algebra/software/small/
 
 * Bettina Eick and Michael Vaughan-Lee: SglPPow - Database of groups of prime-power order for some prime-powers,
