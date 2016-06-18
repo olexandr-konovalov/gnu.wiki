@@ -1,5 +1,7 @@
 Some other mathematical databases (far from complete list in random order):
 
+* ATLAS of Finite Group Representations (Version 3) by  Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, Simon Norton, Simon Nickerson, Steve Linton, John Bray, and Rachel Abbott: http://brauer.maths.qmul.ac.uk/Atlas/v3/
+
 * The Atlas of Small Regular Polytopes by Michael Hartley: http://www.abstract-polytopes.com/atlas/index.html
 
 * Classification of association schemes with small vertices by Izumi Miyamoto and Akihide Hanaki: http://math.shinshu-u.ac.jp/~hanaki/as/
