@@ -18,3 +18,5 @@ http://users.monash.edu.au/~heikod/cubefree.html
 * John H. Conway, Heiko Dietrich and Eamonn A. O’Brien: Counting groups: gnus, moas and other exotica", The Mathematical Intelligencer, March 2008, Volume 30, Issue 2, pp 6-15, http://dx.doi.org/10.1007/BF02985731
 
 * Heiko Dietrich: On the groups of cube-free order. Diploma thesis, University of Braunschweig, 2005, http://users.monash.edu/~heikod/hddats/CubeFreeTh.pdf
+
+* Bettina Eick and Max Horn: The construction of finite solvable groups revisited, Journal of Algebra, Volume 408, 15 June 2014, Pages 166–182, http://dx.doi.org/10.1016/j.jalgebra.2013.09.028
