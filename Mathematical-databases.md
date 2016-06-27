@@ -15,3 +15,5 @@ Some other mathematical databases (far from complete list in random order):
 * LMFDB, the database of L-functions, modular forms, and related objects: http://www.lmfdb.org/
 
 * QaoS - Querying Algebraic Objects System: http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm 
+
+* Parameters of Strongly Regular Graphs by Andries Brouwer: https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
