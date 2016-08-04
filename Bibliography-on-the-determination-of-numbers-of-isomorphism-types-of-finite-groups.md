@@ -20,3 +20,5 @@ http://users.monash.edu.au/~heikod/cubefree.html
 * Heiko Dietrich: On the groups of cube-free order. Diploma thesis, University of Braunschweig, 2005, http://users.monash.edu/~heikod/hddats/CubeFreeTh.pdf
 
 * Bettina Eick and Max Horn: The construction of finite solvable groups revisited, Journal of Algebra, Volume 408, 15 June 2014, Pages 166–182, http://dx.doi.org/10.1016/j.jalgebra.2013.09.028
+
+* Reinhard Laue: Habilitation thesis "Zur Konstruktion und Klassifikation endlicher auflösbarer Gruppen", available [here](http://www.neu.uni-bayreuth.de/de/Uni_Bayreuth/Fakultaeten/1_Mathematik_Physik_und_Informatik/Mathematisches_Institut/mathe_II_kerber/de/download/laue_habil.pdf) (about 900 MB)
