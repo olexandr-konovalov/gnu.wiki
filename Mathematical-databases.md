@@ -26,3 +26,5 @@ http://www.findstat.org/
 * Database of Galois polynomials: http://pari.math.u-bordeaux.fr/galpol/
 
 * A Database for Number Fields: http://galoisdb.math.upb.de/
+
+  * see more at http://galoisdb.math.upb.de/home/custom?page=otherdatabases
