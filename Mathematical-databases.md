@@ -24,3 +24,5 @@ http://www.findstat.org/
 * Optional and standard databases for Magma: http://magma.maths.usyd.edu.au/magma/download/db/ 
 
 * Database of Galois polynomials: http://pari.math.u-bordeaux.fr/galpol/
+
+* A Database for Number Fields: http://galoisdb.math.upb.de/
