@@ -30,3 +30,5 @@ http://www.findstat.org/
 * A Database for Number Fields: http://galoisdb.math.upb.de/
 
   * see more at http://galoisdb.math.upb.de/home/custom?page=otherdatabases
+
+* Database of ring theory: http://ringtheory.herokuapp.com/
