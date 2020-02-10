@@ -32,3 +32,5 @@ http://www.findstat.org/
   * see more at http://galoisdb.math.upb.de/home/custom?page=otherdatabases
 
 * Database of ring theory: http://ringtheory.herokuapp.com/
+
+* Group explorer: https://nathancarter.github.io/group-explorer/
